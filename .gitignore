@@ -1,0 +1,153 @@
+# ================================
+# Python
+# ================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ================================
+# Virtual Environment
+# ================================
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# ================================
+# Jupyter Notebook
+# ================================
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# ================================
+# Large Model Files (DO NOT COMMIT)
+# ================================
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.weights
+
+# ================================
+# Large Data Files (DO NOT COMMIT)
+# ================================
+data/flickr30k_features.pkl
+data/Images/
+data/flickr30k/
+
+# ================================
+# Large Files in Root (if any)
+# ================================
+flickr30k_features.pkl
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# ================================
+# Git LFS (force ignore to prevent LFS uploads)
+# ================================
+.gitattributes
+
+# ================================
+# OS Files
+# ================================
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# ================================
+# IDE / Editors
+# ================================
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ================================
+# Logs & Temp Files
+# ================================
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+*.cache
+
+# ================================
+# Streamlit
+# ================================
+.streamlit/secrets.toml
+
+# ================================
+# Testing
+# ================================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+
+# ================================
+# Misc
+# ================================
+*.bak
+*.orig
+.env
+.env.local
+secrets.toml
